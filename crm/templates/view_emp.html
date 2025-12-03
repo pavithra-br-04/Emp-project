@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    table{
+        margin-left: auto;
+        margin-right: auto;
+        width: 60%;
+        background-color:aliceblue;
+        text-align:center;
+        border-collapse: collapse;
+    }
+    td{
+    
+        border:1px solid black;
+    }
+    th{
+       
+        border:1px solid black;
+    }
+
+</style>
+<body>
+    <!-- {{data}} they are returned as objects we need further processing -->
+
+    <h2 style="text-align: center;">Employee Data</h2>
+    <table >
+        <tr>
+        <th>Emp_Name</th>
+        <th>Emp_role</th>
+        <th>Emp_place</th>
+        <th>Emp_salary</th>
+        </tr>
+        {%for emp in data%}
+        <tr>
+        <td>{{emp.name}}</td>
+        <td>{{emp.role}}</td>
+        <td>{{emp.place}}</td>
+        <td>{{emp.salary}}</td>
+        </tr>
+        {%endfor%}
+    </table>
+</body>
+</html>
